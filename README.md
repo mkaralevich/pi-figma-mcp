@@ -1,3 +1,5 @@
+> Pi now connects to Figma MCP without this extension. [Pi’s MCP guide](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/mcp.md).
+
 > Made @ Shopify
 
 # pi-figma-mcp
